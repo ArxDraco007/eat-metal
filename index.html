@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat Metal!</title>
+    <style>
+      body {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 16px auto;
+      }
+
+      #metal-input {
+        width: 100%;
+        max-width: 400px;
+        padding: 10px;
+        font-size: 16px;
+        box-sizing: border-box;
+      }
+
+      #status {
+        font-weight: bold;
+        font-size: 1.25rem;
+      }
+
+      .edible { color: #167d32; }
+      .not-edible { color: #b42318; }
+      .invalid { color: #8a4b00; }
+
+      #explanation {
+        margin-top: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Eat Metal!</h1>
+    <p>Metal is awesome!</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Metallica-logo-1996.png" alt="Metallica Logo" width="600">
+    <p>But I'm not talkin about that kind of metal.</p>
+    <p>I'm talkin about the kind of metal <u>you can eat!</u></p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Gold_leaf_soft_serve.jpg" alt="Soft serve topped with edible gold leaf" title="Gold leaf soft serve — Project Kei, CC BY-SA 4.0">
+
+    <p>Have you ever wondered how people are able to eat such things?</p>
+
+    <p><strong>Choose any metal name from the periodic table:</strong></p>
+    <input id="metal-input" list="periodic-metals" type="text" placeholder="Type or choose a metal name" autocomplete="off">
+
+    <datalist id="periodic-metals">
+      <option value="Lithium">
+      <option value="Sodium">
+      <option value="Potassium">
+      <option value="Rubidium">
+      <option value="Cesium">
+      <option value="Francium">
+      <option value="Beryllium">
+      <option value="Magnesium">
+      <option value="Calcium">
+      <option value="Strontium">
+      <option value="Barium">
+      <option value="Radium">
+      <option value="Scandium">
+      <option value="Titanium">
+      <option value="Vanadium">
+      <option value="Chromium">
+      <option value="Manganese">
+      <option value="Iron">
+      <option value="Cobalt">
+      <option value="Nickel">
+      <option value="Copper">
+      <option value="Zinc">
+      <option value="Yttrium">
+      <option value="Zirconium">
+      <option value="Niobium">
+      <option value="Molybdenum">
+      <option value="Technetium">
+      <option value="Ruthenium">
+      <option value="Rhodium">
+      <option value="Palladium">
+      <option value="Silver">
+      <option value="Cadmium">
+      <option value="Hafnium">
+      <option value="Tantalum">
+      <option value="Tungsten">
+      <option value="Rhenium">
+      <option value="Osmium">
+      <option value="Iridium">
+      <option value="Platinum">
+      <option value="Gold">
+      <option value="Mercury">
+      <option value="Rutherfordium">
+      <option value="Dubnium">
+      <option value="Seaborgium">
+      <option value="Bohrium">
+      <option value="Hassium">
+      <option value="Meitnerium">
+      <option value="Darmstadtium">
+      <option value="Roentgenium">
+      <option value="Copernicium">
+      <option value="Aluminium">
+      <option value="Gallium">
+      <option value="Indium">
+      <option value="Tin">
+      <option value="Thallium">
+      <option value="Lead">
+      <option value="Bismuth">
+      <option value="Nihonium">
+      <option value="Flerovium">
+      <option value="Moscovium">
+      <option value="Livermorium">
+      <option value="Lanthanum">
+      <option value="Cerium">
+      <option value="Praseodymium">
+      <option value="Neodymium">
+      <option value="Promethium">
+      <option value="Samarium">
+      <option value="Europium">
+      <option value="Gadolinium">
+      <option value="Terbium">
+      <option value="Dysprosium">
+      <option value="Holmium">
+      <option value="Erbium">
+      <option value="Thulium">
+      <option value="Ytterbium">
+      <option value="Lutetium">
+      <option value="Actinium">
+      <option value="Thorium">
+      <option value="Protactinium">
+      <option value="Uranium">
+      <option value="Neptunium">
+      <option value="Plutonium">
+      <option value="Americium">
+      <option value="Curium">
+      <option value="Berkelium">
+      <option value="Californium">
+      <option value="Einsteinium">
+      <option value="Fermium">
+      <option value="Mendelevium">
+      <option value="Nobelium">
+      <option value="Lawrencium">
+    </datalist>
+
+    <p id="status" aria-live="polite"></p>
+
+    <div id="explanation">
+      <p><strong>The SNOBS of the periodic table - <strong>Gold, silver, and platinum are basically the introverts of the periodic table: they don't wanna do nothing with yo stomach acid, they just look nice and experience human insides.</strong></strong></p>
+
+      <p><strong>Detailed explanation:</strong></p>
+      <ul>
+        <li>Gold, silver, and platinum sit at the very bottom of the electrochemical series with strongly positive <em>E</em><sup>°</sup> values:</li>
+        <li><em>E</em><sup>°</sup><sub>Ag<sup>+</sup>/Ag</sub> = +0.80 V</li>
+        <li><em>E</em><sup>°</sup><sub>Pt<sup>2+</sup>/Pt</sub> = +1.20 V</li>
+        <li><em>E</em><sup>°</sup><sub>Au<sup>3+</sup>/Au</sub> = +1.50 V</li>
+      </ul>
+      <p>Because their reduction potentials are much higher than hydrogen's, HCl in the stomach cannot oxidize them into soluble metal ions.</p>
+      <p>They have extreme malleability and high ionization enthalpy.</p>
+      <p>And if you do not understand any of this, MOST PEOPLE DONT!!! But now you atleast know which metals you can eat?!</p>
+    </div>
+
+    <script>
+      const input = document.getElementById('metal-input');
+      const status = document.getElementById('status');
+      const datalistOptions = [...document.querySelectorAll('#periodic-metals option')]
+        .map(option => option.value.toLowerCase());
+
+      function checkMetal() {
+        const metal = input.value.trim();
+        const normalizedMetal = metal.toLowerCase();
+
+        if (!normalizedMetal) {
+          status.textContent = '';
+          status.className = '';
+          return;
+        }
+
+        if (!datalistOptions.includes(normalizedMetal)) {
+          status.textContent = 'Please choose a metal name from the periodic table.';
+          status.className = 'invalid';
+          return;
+        }
+
+        if (['gold', 'silver', 'platinum'].includes(normalizedMetal)) {
+          status.textContent = `${metal} is edible in its pure, elemental form.`;
+          status.className = 'edible';
+        } else {
+          status.textContent = `${metal} is not edible in its pure, elemental form.`;
+          status.className = 'not-edible';
+        }
+      }
+
+      input.addEventListener('input', checkMetal);
+      input.addEventListener('change', checkMetal);
+    </script>
+  </body>
+</html>
